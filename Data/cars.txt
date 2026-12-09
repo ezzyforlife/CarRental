@@ -1,0 +1,5 @@
+1;Lada Vesta;А123АА;1800
+2;Kia Rio;В234ВВ;2300
+3;Hyundai Solaris;С345СС;2400
+4;Toyota Camry;Е456ЕЕ;4200
+5;Renault Duster;К567КК;3200
